@@ -1,0 +1,43 @@
+# INSTELLINGEN - hier pas je zelf aan waar de pagina op let.
+# Regels die met # beginnen zijn opmerkingen en worden genegeerd.
+#
+# Elk blok begint met een kop tussen blokhaken:
+#   [gemeente NAAM]    uitspraken waarin een van de plaatsen voorkomt
+#   [onderwerp NAAM]   een extra label op uitspraken (bv. glazenwassers)
+#
+# Mogelijke regels in een blok (scheid woorden met komma's):
+#   plaatsen: ...            (of: woorden: ...) - er moet minstens een voorkomen
+#   niet: ...                - komt een van deze woorden voor, dan telt de uitspraak niet mee
+#   ook zonder gemeente: ja  - alleen bij [onderwerp]: ook tonen als er geen plaats uit de lijst in staat
+#
+# Let op: woorden worden als heel woord gezocht ("Marken" vindt dus niet "Markeringen").
+# Standaard let het zoeken op hoofdletters: "Marken" telt, "marken" niet. Een woord in
+# HOOFDLETTERS (bv. in een kop) telt ook. Wil je dat uitzetten, zet bij [algemeen]: hoofdletters: nee
+# Zet de plaatsnamen daarom met hoofdletter in de lijst, precies zoals je ze zou schrijven.
+# Een nieuwe gemeente of onderwerp toevoegen = een nieuw blok kopieren en aanpassen.
+
+[algemeen]
+bewaar dagen: 180
+eerste keer terugkijken dagen: 14
+hoofdletters: ja
+
+[gemeente Zaanstad]
+plaatsen: Zaanstad, Zaandam, Zaandijk, Koog aan de Zaan, Krommenie, Wormerveer, Assendelft, Westzaan
+
+[gemeente Purmerend]
+plaatsen: Purmerend
+
+[gemeente Oostzaan]
+plaatsen: Oostzaan
+
+[gemeente Landsmeer]
+plaatsen: Landsmeer, Den Ilp
+
+[gemeente Waterland]
+plaatsen: Waterland, Monnickendam, Broek in Waterland, Marken, Ilpendam, Katwoude, Uitdam, Watergang, Zuiderwoude, Overleek
+
+[gemeente Edam-Volendam]
+plaatsen: Edam-Volendam, Edam, Volendam, Oosthuizen, Beets, Hobrede, Kwadijk, Middelie, Schardam, Warder, Axwijk, Etersheim, Purmer
+
+[gemeente Wormerland]
+plaatsen: Wormerland, Wormer, Jisp, Neck, Spijkerboor, Oostknollendam, Wijdewormer

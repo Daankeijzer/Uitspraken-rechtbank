@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Uitspraken Zaanstreek-Waterland</title>
+<style>
+:root{--bg:#fff;--fg:#1d1d1f;--mut:#6b6b70;--line:#e2e2e6;--acc:#0b5cad;--new:#fff4d6;--warn:#fde2e1}
+@media(prefers-color-scheme:dark){:root{--bg:#161618;--fg:#ececee;--mut:#9a9aa0;--line:#2e2e33;--acc:#6aaeff;--new:#3a3320;--warn:#4a2422}}
+body{font:16px/1.5 system-ui,sans-serif;background:var(--bg);color:var(--fg);max-width:820px;margin:0 auto;padding:20px}
+h1{font-size:1.4rem;margin:0}h2{font-size:1rem;margin:24px 0 4px;color:var(--mut);text-transform:capitalize}
+.mut{color:var(--mut);font-size:.9rem}.top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+button,input{font:inherit;border:1px solid var(--line);background:none;color:var(--fg);border-radius:999px;padding:4px 14px}
+button{cursor:pointer}button.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+input{width:100%;box-sizing:border-box;border-radius:8px;margin-bottom:6px}
+article{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:8px 0}article.nieuw{background:var(--new)}
+.badge{font-size:.75rem;background:var(--acc);color:#fff;border-radius:4px;padding:1px 6px;margin-left:6px}
+.tag{font-size:.78rem;border:1px solid var(--line);border-radius:4px;padding:0 6px;margin-right:4px}
+.warn{background:var(--warn);border-radius:8px;padding:8px 12px;margin:10px 0}
+a{color:var(--acc)}q{display:block;color:var(--mut);font-size:.9rem;margin-top:6px;quotes:none}
+</style></head><body>
+<div class="top"><h1>Uitspraken Zaanstreek-Waterland</h1><button id="gezien">Alles als gezien markeren</button></div>
+<p class="mut" id="status">Laden…</p><div id="waarschuwing"></div>
+<nav id="tabs"></nav><input id="zoek" type="search" placeholder="Zoek in de lijst…"><div id="lijst"></div>
+<script>
+let data, actief = "alles", vorig = null;
+try { vorig = localStorage.getItem("laatsteBezoek"); } catch (e) {}
+const fmt = (d) => d ? new Date(d).toLocaleString("nl-NL", { dateStyle: "short", timeStyle: "short" }) : "";
+const esc = (s) => (s || "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const dag = (d) => { if (!d) return "Datum onbekend"; const v = new Date().toISOString().slice(0, 10), g = new Date(Date.now() - 864e5).toISOString().slice(0, 10);
+  return d === v ? "Vandaag" : d === g ? "Gisteren" : new Date(d).toLocaleDateString("nl-NL", { weekday: "long", day: "numeric", month: "long", year: "numeric" }); };
+function vet(tekst, termen) { let h = esc(tekst);
+  (termen || []).forEach((t) => { const re = new RegExp(esc(t).replace(/[.*+?^${}()|[\]\\]/g, "\\$&").replace(/\s+/g, "\\s+"), "gi"); h = h.replace(re, (m) => "<b>" + m + "</b>"); }); return h; }
+function toon() {
+  const q = document.getElementById("zoek").value.toLowerCase();
+  const items = data.items.filter((i) => (actief === "alles" || i.labels.includes(actief)) &&
+    (!q || (i.samenvatting + i.fragment + i.ecli + i.instantie).toLowerCase().includes(q)));
+  let html = "", laatste = null;
+  items.forEach((i) => {
+    if (i.gepubliceerd !== laatste) { html += `<h2>${esc(dag(i.gepubliceerd))}</h2>`; laatste = i.gepubliceerd; }
+    const nieuw = vorig && i.gevonden > vorig;
+    html += `<article class="${nieuw ? "nieuw" : ""}"><strong>${esc(i.instantie)}</strong> · uitspraak ${esc(i.uitspraakdatum)}${nieuw ? '<span class="badge">nieuw</span>' : ""}
+    <div><a href="${esc(i.link)}" target="_blank" rel="noopener">${esc(i.ecli)}</a></div>
+    <div>${i.samenvatting ? vet(i.samenvatting, i.termen) : ""}</div>${!i.samenvatting && i.fragment ? `<q>${vet(i.fragment, i.termen)}</q>` : ""}
+    <div style="margin-top:6px">${i.labels.map((l) => `<span class="tag">${esc(l)}</span>`).join("")}</div></article>`;
+  });
+  document.getElementById("lijst").innerHTML = html || "<p>Geen uitspraken gevonden.</p>";
+}
+fetch("data.json?" + Date.now()).then((r) => r.json()).then((d) => {
+  data = d;
+  const nieuw = d.items.filter((i) => vorig && i.gevonden > vorig).length, uren = (Date.now() - new Date(d.laatsteCheck)) / 36e5;
+  document.getElementById("status").textContent = `Laatst gecontroleerd: ${fmt(d.laatsteCheck)}` + (vorig ? ` · ${nieuw} nieuw sinds je vorige bezoek` : "");
+  const w = [];
+  if (uren > 14) w.push(`De gegevens zijn ${Math.round(uren)} uur oud: het automatisch ophalen lijkt vast te zitten.`);
+  if (d.fouten) w.push(`${d.fouten} uitspraken konden niet worden opgehaald; de volgende run probeert het opnieuw.`);
+  (d.meldingen || []).forEach((m) => w.push(m));
+  document.getElementById("waarschuwing").innerHTML = w.map((m) => `<div class="warn">${esc(m)}</div>`).join("");
+  const tabs = document.getElementById("tabs");
+  [{ naam: "alles" }, ...d.tabs].forEach((t) => {
+    const b = document.createElement("button"); b.textContent = t.naam === "alles" ? "Alles" : t.naam; b.className = t.naam === actief ? "on" : "";
+    b.onclick = () => { actief = t.naam; [...tabs.children].forEach((c) => c.className = c === b ? "on" : ""); toon(); }; tabs.appendChild(b);
+  });
+  document.getElementById("zoek").oninput = toon;
+  document.getElementById("gezien").onclick = () => { try { localStorage.setItem("laatsteBezoek", new Date().toISOString()); } catch (e) {} vorig = new Date().toISOString(); toon(); };
+  toon();
+  if (!vorig) { try { localStorage.setItem("laatsteBezoek", new Date().toISOString()); } catch (e) {} }
+}).catch(() => { document.getElementById("status").textContent = "data.json kon niet worden geladen."; });
+</script></body></html>
