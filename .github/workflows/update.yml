@@ -1,0 +1,32 @@
+name: Uitspraken ophalen
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+    inputs:
+      dagen:
+        description: "Optioneel: aantal dagen terugkijken (bv. 30). Leeg laten = gewoon doorgaan."
+        required: false
+permissions:
+  contents: write
+concurrency: uitspraken
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node fetch.mjs
+        env:
+          TERUG_DAGEN: ${{ inputs.dagen }}
+      - name: Opslaan
+        run: |
+          git config user.name "uitspraken-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data.json
+          git diff --cached --quiet || git commit -m "Update uitspraken"
+          git pull --rebase
+          git push
