@@ -4,7 +4,7 @@ const BASIS = "https://data.rechtspraak.nl/uitspraken";
 const meldingen = [];
 
 function leesInstellingen() {
-  const alg = { bewaar: 180, terug: 14, hoofdletters: true }, blokken = [];
+  const alg = { bewaar: 180, terug: 14, vanaf: null, hoofdletters: true }, blokken = [];
   let huidig = null;
   readFileSync("instellingen.txt", "utf8").split(/\r?\n/).forEach((r, i) => {
     const t = r.trim();
@@ -23,6 +23,9 @@ function leesInstellingen() {
     const lijst = w.split(",").map((s) => s.trim()).filter(Boolean);
     if (huidig.soort === "algemeen" && k === "bewaar dagen") alg.bewaar = +w || 180;
     else if (huidig.soort === "algemeen" && k === "eerste keer terugkijken dagen") alg.terug = +w || 14;
+    else if (huidig.soort === "algemeen" && k === "eerste keer vanaf datum") {
+      if (/^\d{4}-\d{2}-\d{2}$/.test(w)) alg.vanaf = w; else meldingen.push(`instellingen.txt regel ${i + 1}: datum moet er zo uitzien: 2026-12-22`);
+    }
     else if (huidig.soort === "algemeen" && k === "hoofdletters") alg.hoofdletters = !/^(nee|no|false)$/i.test(w);
     else if (huidig.soort !== "algemeen" && (k === "plaatsen" || k === "woorden")) huidig.woorden.push(...lijst);
     else if (huidig.soort !== "algemeen" && k === "niet") huidig.niet.push(...lijst);
@@ -44,7 +47,7 @@ const data = existsSync("data.json") ? JSON.parse(readFileSync("data.json", "utf
 const nu = new Date();
 const terug = +process.env.TERUG_DAGEN || 0;
 const sinds = terug ? new Date(nu - terug * 864e5)
-  : data.lastRun ? new Date(new Date(data.lastRun) - 12 * 3600e3) : new Date(nu - alg.terug * 864e5);
+  : data.lastRun ? new Date(new Date(data.lastRun) - 12 * 3600e3) : alg.vanaf ? new Date(alg.vanaf + "T00:00:00Z") : new Date(nu - alg.terug * 864e5);
 
 const pauze = (ms) => new Promise((r) => setTimeout(r, ms));
 async function haal(url, pogingen = 3) {

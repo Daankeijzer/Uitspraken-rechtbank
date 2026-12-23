@@ -18,7 +18,7 @@
 
 [algemeen]
 bewaar dagen: 180
-eerste keer terugkijken dagen: 14
+eerste keer vanaf datum: 2026-12-22
 hoofdletters: ja
 
 [gemeente Zaanstad]
