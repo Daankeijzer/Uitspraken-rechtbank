@@ -1,6 +1,6 @@
 {
- "lastRun": "2026-12-23T10:31:37.716Z",
- "laatsteCheck": "2026-12-23T10:31:37.716Z",
+ "lastRun": "2026-12-23T12:46:07.095Z",
+ "laatsteCheck": "2026-12-23T12:46:07.095Z",
  "fouten": 0,
  "meldingen": [],
  "tabs": [
@@ -209,6 +209,22 @@
    ],
    "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2026:3487",
    "gevonden": "2026-12-23T10:31:37.716Z"
+  },
+  {
+   "ecli": "ECLI:NL:RBNHO:2026:15912",
+   "gepubliceerd": "2026-11-20",
+   "uitspraakdatum": "2026-11-05",
+   "instantie": "Rechtbank Noord-Holland",
+   "samenvatting": "Ontslag ouders als bewindvoerders en mentoren op verzoek van een derde (zorginstelling) wegens gewichtige redenen",
+   "fragment": "…oek tot ontslag van de mentoren en bewindvoerders en benoeming van een opvolgend mentor en bewindvoerder op verzoek van: Stichting Odion gevestigd te Wormer hierna te noemen: verzoeker, In het mentorschap en bewind van: [betrokkene] , geboren te [geboorteplaats] op [geboortedatum] , wonende te [adres] , hierna te noemen: betrokkene, van wie thans de mentoren en bewindvoerders zijn: [uitvoerder 1] …",
+   "termen": [
+    "Wormer"
+   ],
+   "labels": [
+    "Wormerland"
+   ],
+   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNHO:2026:15912",
+   "gevonden": "2026-12-23T12:46:07.095Z"
   },
   {
    "ecli": "ECLI:NL:RBNHO:2026:15102",
