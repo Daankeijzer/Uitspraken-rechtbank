@@ -1,6 +1,6 @@
 {
- "lastRun": "2026-12-24T06:52:14.295Z",
- "laatsteCheck": "2026-12-24T06:52:14.295Z",
+ "lastRun": "2026-12-24T09:45:05.967Z",
+ "laatsteCheck": "2026-12-24T09:45:05.967Z",
  "fouten": 0,
  "meldingen": [],
  "tabs": [
@@ -259,6 +259,22 @@
    ],
    "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12338",
    "gevonden": "2026-12-23T10:31:37.716Z"
+  },
+  {
+   "ecli": "ECLI:NL:RBNHO:2026:17336",
+   "gepubliceerd": "2026-12-10",
+   "uitspraakdatum": "2026-12-11",
+   "instantie": "Rechtbank Noord-Holland",
+   "samenvatting": "Een aanvraag om een horeca-exploitatievergunning is buiten behandeling gesteld vanwege onvoldoende gegevens. Wet Bibob is van toepassing als sprake is van een horecabedrijf. Eiser stelt dat hij geen horecabedrijf uitbaat, er worden geen etenswaren verkocht om deze ter plaatse te nuttigen. In de APV van Zaanstad zijn, in afwijking van de model-APV, de woorden ‘ter plaatse’ weggelaten. Bij een bezorgservice is van een directe consumptie geen sprake",
+   "fragment": "… een horecabedrijf. Eiser stelt dat hij geen horecabedrijf uitbaat, er worden geen etenswaren verkocht om deze ter plaatse te nuttigen. In de APV van Zaanstad zijn, in afwijking van de model-APV, de woorden ‘ter plaatse’ weggelaten. Bij een bezorgservice is van een directe consumptie geen sprake. Niet gebleken dat eiser sinds zijn aanvraag maaltijden verkoopt die in zijn zaak kunnen worden opgeget…",
+   "termen": [
+    "Zaanstad"
+   ],
+   "labels": [
+    "Zaanstad"
+   ],
+   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNHO:2026:17336",
+   "gevonden": "2026-12-24T09:45:05.967Z"
   },
   {
    "ecli": "ECLI:NL:GHDHA:2026:3487",
