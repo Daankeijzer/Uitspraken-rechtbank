@@ -1,6 +1,6 @@
 {
- "lastRun": "2026-12-24T09:45:05.967Z",
- "laatsteCheck": "2026-12-24T09:45:05.967Z",
+ "lastRun": "2026-12-24T12:45:44.720Z",
+ "laatsteCheck": "2026-12-24T12:45:44.720Z",
  "fouten": 0,
  "meldingen": [],
  "tabs": [
@@ -307,6 +307,22 @@
    ],
    "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNHO:2026:15912",
    "gevonden": "2026-12-23T12:46:07.095Z"
+  },
+  {
+   "ecli": "ECLI:NL:RBNHO:2026:15091",
+   "gepubliceerd": "2026-11-05",
+   "uitspraakdatum": "2026-11-04",
+   "instantie": "Rechtbank Noord-Holland",
+   "samenvatting": "Vovo (nood)opvang Wmo vrouw en minderjarige kinderen. Kortgesloten. Vovo afgewezen en beroep ongegrond. Het college heeft onderzocht en vastgesteld dat eiseres zelfredzaam is. Zij valt daarom niet onder de doelgroep van de Wmo. Dreiging ex-partner binnen kennissenkring. Ook verblijf buiten kennissenkring mogelijk. Noodopvang hoeft niet voortgezet te worden nu duidelijk is dat eiseres zelfredzaam is.",
+   "fragment": "…e namens haar minderjarige kinderen [naam 1] en [naam 2] (gemachtigde: mr. Y. Spijker), en het college van burgemeester en wethouders van de gemeente Purmerend , verweerder. Inleiding 1. In deze uitspraak beslist de voorzieningenrechter op het verzoek van verzoekster om een ordemaatregel te treffen vooruitlopend op de (verdere) behandeling van haar verzoek om een voorlopige voorziening. 2. Verzoek…",
+   "termen": [
+    "Purmerend"
+   ],
+   "labels": [
+    "Purmerend"
+   ],
+   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNHO:2026:15091",
+   "gevonden": "2026-12-24T12:45:44.720Z"
   },
   {
    "ecli": "ECLI:NL:RBNHO:2026:15102",
