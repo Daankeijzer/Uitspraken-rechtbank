@@ -1,6 +1,6 @@
 {
- "lastRun": "2026-12-28T12:48:14.753Z",
- "laatsteCheck": "2026-12-28T12:48:14.753Z",
+ "lastRun": "2026-12-28T15:42:22.302Z",
+ "laatsteCheck": "2026-12-28T15:42:22.302Z",
  "fouten": 0,
  "meldingen": [],
  "tabs": [
@@ -34,6 +34,22 @@
   }
  ],
  "items": [
+  {
+   "ecli": "ECLI:NL:RBNHO:2026:18318",
+   "gepubliceerd": "2026-12-24",
+   "uitspraakdatum": "2026-12-22",
+   "instantie": "Rechtbank Noord-Holland",
+   "samenvatting": "Vovo kennelijk ongegrond. Financieel geschil. Geen spoedeisend belang.",
+   "fragment": "…ter van 22 december 2026 in de zaak tussen [verzoeker] , uit Ankara, Turkije, verzoeker en het college van burgemeester en wethouders van de gemeente Zaanstad (gemachtigde: mr. G.M. Pierik). Inleiding 1.1. In deze uitspraak beslist de voorzieningenrechter op het verzoek om een voorlopige voorziening van verzoeker tegen het opleggen van een bestuurlijke boete. Het oordeel van de voorzieningenrechte…",
+   "termen": [
+    "Zaanstad"
+   ],
+   "labels": [
+    "Zaanstad"
+   ],
+   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNHO:2026:18318",
+   "gevonden": "2026-12-28T15:42:22.302Z"
+  },
   {
    "ecli": "ECLI:NL:RBNHO:2026:18309",
    "gepubliceerd": "2026-12-24",
@@ -387,6 +403,22 @@
    ],
    "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNHO:2026:17061",
    "gevonden": "2026-12-28T12:48:14.753Z"
+  },
+  {
+   "ecli": "ECLI:NL:RBNHO:2026:16958",
+   "gepubliceerd": "2026-12-03",
+   "uitspraakdatum": "2026-11-25",
+   "instantie": "Rechtbank Noord-Holland",
+   "samenvatting": "Naheffingsaanslag parkeerbelasting. Onmiddellijk laden en lossen. Beroep gegrond.",
+   "fragment": "…ige kamer van 25 november 2026 in de zaak tussen [belanghebbende] , wonende te [woonplaats] , belanghebbende, en de heffingsambtenaar van de gemeente Purmerend, verweerder. Procesverloop Verweerder heeft aan [bedrijf] B.V. een naheffingsaanslag parkeerbelasting (hierna: de naheffingsaanslag) opgelegd ten bedrage van € 83,85, bestaande uit € 1,85 parkeerbelasting en € 82 kosten naheffing. Bij uitsp…",
+   "termen": [
+    "Purmerend"
+   ],
+   "labels": [
+    "Purmerend"
+   ],
+   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNHO:2026:16958",
+   "gevonden": "2026-12-28T15:42:22.302Z"
   },
   {
    "ecli": "ECLI:NL:RBNHO:2026:16882",
