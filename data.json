@@ -1,6 +1,6 @@
 {
- "lastRun": "2026-12-28T09:52:20.309Z",
- "laatsteCheck": "2026-12-28T09:52:20.309Z",
+ "lastRun": "2026-12-28T12:48:14.753Z",
+ "laatsteCheck": "2026-12-28T12:48:14.753Z",
  "fouten": 0,
  "meldingen": [],
  "tabs": [
@@ -34,6 +34,22 @@
   }
  ],
  "items": [
+  {
+   "ecli": "ECLI:NL:RBNHO:2026:18309",
+   "gepubliceerd": "2026-12-24",
+   "uitspraakdatum": "2026-12-15",
+   "instantie": "Rechtbank Noord-Holland",
+   "samenvatting": "Vovo rolstoelbus voorziening Wmo. Kortsluiten. Beroep gegrond en amtsbhalve vovo getroffen. Het college heeft niet gemotiveerd op grond waarvan de eerdere (nog lopende) voorziening ingetrokken werd. Niet voldaan aan artikel 2.3.10 Wmo. Ook onvoldoende onderzoek gedaan naar situatie eiseres. Onvoldoende gemotiveerd dat een rolstoeltaxi een passende oplossing is voor eiseres.",
+   "fragment": "…sen [eiseres] , uit [plaats] , eiseres (gemachtigden: mr. K.G.M. Balak en mr. J. Deul), en het college van burgemeester en wethouders van de gemeente Zaanstad (gemachtigden: [gemachtigde 1] en mr. [gemachtigde 2] ) Samenvatting 1. Deze uitspraak gaat over de afwijzing van de aanvraag van eiseres voor een rolstoelbus. Eiseres is het niet eens met de afwijzing van de aanvraag. Zij heeft daarom beroe…",
+   "termen": [
+    "Zaanstad"
+   ],
+   "labels": [
+    "Zaanstad"
+   ],
+   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNHO:2026:18309",
+   "gevonden": "2026-12-28T12:48:14.753Z"
+  },
   {
    "ecli": "ECLI:NL:RBNHO:2026:18292",
    "gepubliceerd": "2026-12-24",
@@ -309,6 +325,22 @@
    "gevonden": "2026-12-23T10:31:37.716Z"
   },
   {
+   "ecli": "ECLI:NL:RBDHA:2026:36744",
+   "gepubliceerd": "2026-12-11",
+   "uitspraakdatum": "2026-11-10",
+   "instantie": "Rechtbank Den Haag",
+   "samenvatting": "Ondertoezichtstelling.",
+   "fragment": "… F.J.N. Hendriksen Rattan-Tewari te Amsterdam, en [de moeder] , de moeder, wonende op een bij de rechtbank bekend adres, advocaat: mr. I.M. Thieme te Zaandam. De kinderrechter merkt als informant aan: Stichting Leger des Heils Jeugdbescherming & Reclassering , hierna te noemen: de gecertificeerde instelling. 1 Het verloop van de procedure 1.1. De kinderrechter neemt de volgende stukken mee in de b…",
+   "termen": [
+    "Zaandam"
+   ],
+   "labels": [
+    "Zaanstad"
+   ],
+   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2026:36744",
+   "gevonden": "2026-12-28T12:48:14.753Z"
+  },
+  {
    "ecli": "ECLI:NL:RBNHO:2026:17336",
    "gepubliceerd": "2026-12-10",
    "uitspraakdatum": "2026-12-11",
@@ -339,6 +371,38 @@
    ],
    "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2026:3487",
    "gevonden": "2026-12-23T10:31:37.716Z"
+  },
+  {
+   "ecli": "ECLI:NL:RBNHO:2026:17061",
+   "gepubliceerd": "2026-12-07",
+   "uitspraakdatum": "2026-11-19",
+   "instantie": "Rechtbank Noord-Holland",
+   "samenvatting": "relatie minderjarige en moeder ernstig verstoord; moeder ontkent dat zij minderjarige heeft mishandeld; verlenging ots + muhp",
+   "fragment": "…rjarige] . De kinderrechter merkt als belanghebbenden aan: [de moeder] , hierna te noemen de moeder, wonende in [plaats] , advocaat: mr. J.M. Kers te Purmerend, [de vader] , hierna te noemen de vader, wonende in [plaats] , de gecertificeerde instelling Stichting Jeugdbescherming Regio Amsterdam, hierna te noemen: de GI, gevestigd te Amsterdam. 1 Het verloop van de procedure 1.1. De kinderrechter n…",
+   "termen": [
+    "Purmerend"
+   ],
+   "labels": [
+    "Purmerend"
+   ],
+   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNHO:2026:17061",
+   "gevonden": "2026-12-28T12:48:14.753Z"
+  },
+  {
+   "ecli": "ECLI:NL:RBNHO:2026:16882",
+   "gepubliceerd": "2026-12-02",
+   "uitspraakdatum": "2026-11-19",
+   "instantie": "Rechtbank Noord-Holland",
+   "samenvatting": "gesloten plaatsing van minderjarige van 13 jaar",
+   "fragment": "…a te noemen de Raad, over [de minderjarige] , geboren op [geboortedatum] in [plaats] , hierna te noemen [de minderjarige] , advocaat mr. D.E. Oud uit Krommenie. De kinderrechter merkt als belanghebbende aan: [de moeder] , hierna te noemen de moeder, wonende op een bij de rechtbank bekend adres. De kinderrechter merkt als informant aan: de gecertificeerde instelling Stichting Jeugdbescherming Regio…",
+   "termen": [
+    "Krommenie"
+   ],
+   "labels": [
+    "Zaanstad"
+   ],
+   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNHO:2026:16882",
+   "gevonden": "2026-12-28T12:48:14.753Z"
   },
   {
    "ecli": "ECLI:NL:RBNHO:2026:15912",
