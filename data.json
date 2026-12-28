@@ -1,6 +1,6 @@
 {
- "lastRun": "2026-12-28T07:08:50.818Z",
- "laatsteCheck": "2026-12-28T07:08:50.818Z",
+ "lastRun": "2026-12-28T09:52:20.309Z",
+ "laatsteCheck": "2026-12-28T09:52:20.309Z",
  "fouten": 0,
  "meldingen": [],
  "tabs": [
@@ -355,6 +355,38 @@
    ],
    "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNHO:2026:15912",
    "gevonden": "2026-12-23T12:46:07.095Z"
+  },
+  {
+   "ecli": "ECLI:NL:RBNHO:2026:15282",
+   "gepubliceerd": "2026-11-10",
+   "uitspraakdatum": "2026-11-06",
+   "instantie": "Rechtbank Noord-Holland",
+   "samenvatting": "In deze zaak vordert een verhuurder in kort geding ontruiming van een huurwoning. Deze vordering zal worden toegewezen, omdat het beroep van de huurder op opschorting van de huurbetaling vanwege gebreken niet slaagt. De huurder heeft vijftien maanden geen huur betaald. De huurachterstand is zo groot dat ontruiming vooruitlopend op ontbinding gerechtvaardigd is.",
+   "fragment": "…terstand is zo groot dat ontruiming vooruitlopend op ontbinding gerechtvaardigd is. RECHTBANK NOORD-HOLLAND Civiel recht Kantonrechter Zittingsplaats Zaanstad Zaaknummer: 12390302 \\ VV EXPL 26-74 Vonnis in kort geding van 6 november 2026 (NE) in de zaak van [eiser] , te [woonplaats] , eisende partij, hierna te noemen: [eiser] , gemachtigde: mr. M. Meijer, tegen [gedaagde] , te [woonplaats] , gedaa…",
+   "termen": [
+    "Zaanstad"
+   ],
+   "labels": [
+    "Zaanstad"
+   ],
+   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNHO:2026:15282",
+   "gevonden": "2026-12-28T09:52:20.309Z"
+  },
+  {
+   "ecli": "ECLI:NL:RBNHO:2026:15220",
+   "gepubliceerd": "2026-11-09",
+   "uitspraakdatum": "2026-11-10",
+   "instantie": "Rechtbank Noord-Holland",
+   "samenvatting": "In deze zaak verzoekt de werknemer om toekenning van een billijke vergoeding na een ontslag op staande voet door de werkgever. De kantonrechter wijst het verzoek toe, omdat het ontslag niet (rechts)geldig is.",
+   "fragment": "…. De kantonrechter wijst het verzoek toe, omdat het ontslag niet (rechts)geldig is. RECHTBANK NOORD-HOLLAND Civiel recht Kantonrechter Zittingsplaats Zaanstad Zaaknummer / rekestnummer: 12344961 \\ AO VERZ 26-29 (rvk) Beschikking van 10 november 2026 in de zaak van [verzoekster] , te [woonplaats] , verzoekende partij, hierna te noemen: [verzoekster] , gemachtigde: mr. A. Brinkman, tegen de besloten…",
+   "termen": [
+    "Zaanstad"
+   ],
+   "labels": [
+    "Zaanstad"
+   ],
+   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNHO:2026:15220",
+   "gevonden": "2026-12-28T09:52:20.309Z"
   },
   {
    "ecli": "ECLI:NL:RBNHO:2026:15091",
