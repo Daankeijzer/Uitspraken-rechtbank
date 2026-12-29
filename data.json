@@ -1,6 +1,6 @@
 {
- "lastRun": "2026-12-29T07:07:34.159Z",
- "laatsteCheck": "2026-12-29T07:07:34.159Z",
+ "lastRun": "2026-12-29T09:46:08.670Z",
+ "laatsteCheck": "2026-12-29T09:46:08.670Z",
  "fouten": 0,
  "meldingen": [],
  "tabs": [
@@ -339,6 +339,22 @@
    ],
    "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12338",
    "gevonden": "2026-12-23T10:31:37.716Z"
+  },
+  {
+   "ecli": "ECLI:NL:GHAMS:2026:3494",
+   "gepubliceerd": "2026-12-15",
+   "uitspraakdatum": "2026-12-15",
+   "instantie": "Gerechtshof Amsterdam",
+   "samenvatting": "Financieel recht. Opzegging bancaire relatie. Naar aanleiding van contante stortingen en doorstortingen binnen een groep vennootschappen heeft de bank een cliëntenonderzoek verricht op grond van de Wwft. In 2023 heeft de bank de klantrelatie met de vennootschappen beëindigd. De bank heeft onvoldoende informatie verkregen om vast te kunnen stellen dat de stortingen geen verband hielden met witwassen of financieren van terrorisme. Er zijn bovendien",
+   "fragment": "… PARK HOLDING B.V. , gevestigd te Oosteind, VETERINAIRE GROOTHANDEL WIJCHEN B.V. , gevestigd te Breda, appellantes, advocaat: mr. S.N. Peijnenburg te Purmerend, tegen COÖPERATIEVE RABOBANK U.A. , gevestigd te Amsterdam, geïntimeerde, advocaat: mr. T.R.B. de Greve te Amsterdam. Appellantes worden hierna gezamenlijk aangeduid als VHM c.s. en afzonderlijk als VHM, Bomas, Park Holding en VGW. Geïntime…",
+   "termen": [
+    "Purmerend"
+   ],
+   "labels": [
+    "Purmerend"
+   ],
+   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2026:3494",
+   "gevonden": "2026-12-29T09:46:08.670Z"
   },
   {
    "ecli": "ECLI:NL:RBDHA:2026:36744",
