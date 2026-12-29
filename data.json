@@ -1,6 +1,6 @@
 {
- "lastRun": "2026-12-29T09:46:08.670Z",
- "laatsteCheck": "2026-12-29T09:46:08.670Z",
+ "lastRun": "2026-12-29T12:46:34.867Z",
+ "laatsteCheck": "2026-12-29T12:46:34.867Z",
  "fouten": 0,
  "meldingen": [],
  "tabs": [
@@ -355,6 +355,22 @@
    ],
    "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2026:3494",
    "gevonden": "2026-12-29T09:46:08.670Z"
+  },
+  {
+   "ecli": "ECLI:NL:RBDHA:2026:36911",
+   "gepubliceerd": "2026-12-12",
+   "uitspraakdatum": "2026-11-11",
+   "instantie": "Rechtbank Den Haag",
+   "samenvatting": "echtscheiding, geschil over de vraag of de gewijzigde huwelijkse voorwaarden (koude uitsluiting zonder verrekenbeding) in stand kunnen blijven of nietig dan wel vernietigbaar zijn. Rechtbank niet bevoegd tav eenvoudige gemeenschap omdat de echtelijke woning zich in Nieuw-Zeeland bevindt.",
+   "fragment": "…rzoek van: [de man] , de man, wonende op een bij de rechtbank bekend adres advocaat: mr. M.L. Wierstra te Den Haag (voorheen mr. G.F.H. Velthuizen te Zaandam). Als belanghebbende wordt aangemerkt: [de vrouw] , de vrouw, wonende op een bij de rechtbank bekend adres, advocaat: mr. S. Vermeule te Den Haag. Procedure De rechtbank heeft kennisgenomen van de stukken, waaronder: Van de zijde van de man: …",
+   "termen": [
+    "Zaandam"
+   ],
+   "labels": [
+    "Zaanstad"
+   ],
+   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2026:36911",
+   "gevonden": "2026-12-29T12:46:34.867Z"
   },
   {
    "ecli": "ECLI:NL:RBDHA:2026:36744",
