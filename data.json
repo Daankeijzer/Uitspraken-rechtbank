@@ -1,6 +1,6 @@
 {
- "lastRun": "2026-12-30T03:46:34.285Z",
- "laatsteCheck": "2026-12-30T03:46:34.285Z",
+ "lastRun": "2026-12-30T06:54:24.081Z",
+ "laatsteCheck": "2026-12-30T06:54:24.081Z",
  "fouten": 0,
  "meldingen": [],
  "tabs": [
@@ -339,6 +339,22 @@
    ],
    "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12338",
    "gevonden": "2026-12-23T10:31:37.716Z"
+  },
+  {
+   "ecli": "ECLI:NL:GHAMS:2026:3499",
+   "gepubliceerd": "2026-12-15",
+   "uitspraakdatum": "2026-12-15",
+   "instantie": "Gerechtshof Amsterdam",
+   "samenvatting": "WWZ. Ontslag op staande voet wel rechtsgeldig. Ontslag onverwijld gegeven en sprake van dringende reden. Toewijzing gefixeerde schadevergoeding verzocht door werkgever. Verzoek om loon, billijke vergoeding en transtievergoeding werknemer afgewezen",
+   "fragment": "…zaak van [appellant] , wonende in [plaats] , appellant in principaal hoger beroep, geïntimeerde in incidenteel hoger beroep, advocaat: mr. J. Jong te Zaandam, en KONINKLIJKE LUCHTVAART MAATSCHAPPIJ N.V. , gevestigd in Amstelveen, geïntimeerde in principaal hoger beroep, appellante in incidenteel hoger beroep, advocaat: mr. T. Ridder te Amsterdam. Het hof noemt partijen hierna [appellant] en KLM. 1…",
+   "termen": [
+    "Zaandam"
+   ],
+   "labels": [
+    "Zaanstad"
+   ],
+   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2026:3499",
+   "gevonden": "2026-12-30T06:54:24.081Z"
   },
   {
    "ecli": "ECLI:NL:GHAMS:2026:3494",
