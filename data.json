@@ -1,6 +1,6 @@
 {
- "lastRun": "2026-12-30T09:43:57.661Z",
- "laatsteCheck": "2026-12-30T09:43:57.661Z",
+ "lastRun": "2026-12-30T12:44:32.187Z",
+ "laatsteCheck": "2026-12-30T12:44:32.187Z",
  "fouten": 0,
  "meldingen": [],
  "tabs": [
@@ -387,6 +387,22 @@
    ],
    "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2026:3494",
    "gevonden": "2026-12-29T09:46:08.670Z"
+  },
+  {
+   "ecli": "ECLI:NL:RBNHO:2026:17455",
+   "gepubliceerd": "2026-12-14",
+   "uitspraakdatum": "2026-11-27",
+   "instantie": "Rechtbank Noord-Holland",
+   "samenvatting": "Geen voorziening getroffen na beëindiging leerlingenvervoer. Begeleiding van verzoekster tijdens het vervoer, lijkt een oplossing te zijn waar beide partijen achter staan. Het is de verantwoordelijkheid van de ouders om die begeleiding te regelen. Het college heeft zich voldoende ingespannen om hen daarbij behulpzaam te zijn.",
+   "fragment": "…1] , uit Zaandam, verzoekster, (wettelijk vertegenwoordigd door haar moeder: [naam 2] ) en het college van burgemeester en wethouders van de gemeente Zaanstad (gemachtigde: mr. A. Slotboom). Samenvatting 1. Deze uitspraak op het verzoek om een voorlopige voorziening gaat over de beëindiging van het leerlingenvervoer van verzoekster. Verzoekster is het hier niet mee eens. Zij verzoekt daarom om een…",
+   "termen": [
+    "Zaanstad"
+   ],
+   "labels": [
+    "Zaanstad"
+   ],
+   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNHO:2026:17455",
+   "gevonden": "2026-12-30T12:44:32.187Z"
   },
   {
    "ecli": "ECLI:NL:RBDHA:2026:36911",
