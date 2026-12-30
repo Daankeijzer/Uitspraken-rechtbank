@@ -1,6 +1,6 @@
 {
- "lastRun": "2026-12-30T06:54:24.081Z",
- "laatsteCheck": "2026-12-30T06:54:24.081Z",
+ "lastRun": "2026-12-30T09:43:57.661Z",
+ "laatsteCheck": "2026-12-30T09:43:57.661Z",
  "fouten": 0,
  "meldingen": [],
  "tabs": [
@@ -34,6 +34,22 @@
   }
  ],
  "items": [
+  {
+   "ecli": "ECLI:NL:RVS:2026:7748",
+   "gepubliceerd": "2026-12-30",
+   "uitspraakdatum": "2026-12-30",
+   "instantie": "Raad van State",
+   "samenvatting": "Bij besluit van 18 oktober 2023 heeft het college van burgemeester en wethouders van Zaanstad het verzoek van [appellante] om handhavend op te treden tegen het zonder de vereiste omgevingsvergunning verbouwen van de woning aan de [locatie A] in Zaandam, afgewezen. [appellante] woont in de onmiddellijke nabijheid van de [locatie A]. Zij heeft het college gevraagd handhavend op te treden tegen het verbouwen van de woning op dat perceel omdat daarvo",
+   "fragment": "…Bij besluit van 18 oktober 2023 heeft het college van burgemeester en wethouders van Zaanstad het verzoek van [appellante] om handhavend op te treden tegen het zonder de vereiste omgevingsvergunning verbouwen van de woning aan de [locatie A] in Zaandam, afgewezen. [appellante] woont in de onmiddellijke nabijheid van de [locatie A]. Z…",
+   "termen": [
+    "Zaanstad"
+   ],
+   "labels": [
+    "Zaanstad"
+   ],
+   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:7748",
+   "gevonden": "2026-12-30T09:43:57.661Z"
+  },
   {
    "ecli": "ECLI:NL:RBNHO:2026:18318",
    "gepubliceerd": "2026-12-24",
@@ -707,6 +723,22 @@
    ],
    "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNHO:2026:11876",
    "gevonden": "2026-12-23T10:31:37.716Z"
+  },
+  {
+   "ecli": "ECLI:NL:GHAMS:2026:2484",
+   "gepubliceerd": "2026-09-01",
+   "uitspraakdatum": "2026-09-01",
+   "instantie": "Gerechtshof Amsterdam",
+   "samenvatting": "Grondspeculatie. Koper vordert ongedaanmaking van de koopovereenkomsten. Oneerlijke handelspraktijk, toewijzing vordering.",
+   "fragment": "… veroordeelt Vastgoed Neder-land B.V. in de proceskosten in hoger beroep, tot nu vastgesteld op € 11.621,50. Dit arrest is gewezen door mrs. M.E. van Neck, I. de Greef en R.L. de Graaff en door de rolraadsheer in het openbaar uitgesproken op 1 september 2026.…",
+   "termen": [
+    "Neck"
+   ],
+   "labels": [
+    "Wormerland"
+   ],
+   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2026:2484",
+   "gevonden": "2026-12-30T09:43:57.661Z"
   },
   {
    "ecli": "ECLI:NL:RBNHO:2026:9367",
